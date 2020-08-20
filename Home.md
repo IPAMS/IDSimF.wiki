@@ -15,7 +15,3 @@ This is the primary / official repository of IDSimF maintained by ipaMS.
 ## Current development status
 
 IDSimF is in an early development state. Nevertheless, it was already used for many productive simulations and modelling. 
-
-IDSimF is being prepared for initial publication as an open source project which requires the reimplementation of some submodules of the framework. It was planned to finish the first public version of IDSimF until the annual meeting of the ASMS 2020. Unfortunately, dealing with the ongoing Covid-19 crisis and some unrelated health issues of one of the primary developers lead to a significant delay of the development process. 
-
-We plan to release the first open version of IDSimF in summer 2020, probably around end of July / begin of August. 
